@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vazhikatti · UX Case Study by Susmitha Suruthi.N</title>
+<meta name="description" content="Vazhikatti: one app to plan, pay for and track bus, metro and train journeys in Chennai. A UX case study by Susmitha Suruthi.N.">
+<meta name="author" content="Susmitha Suruthi.N">
+<meta name="theme-color" content="#0A1216">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vazhikatti · UX Case Study">
+<meta property="og:description" content="One app to plan, pay for and track bus, metro and train journeys. A UX case study by Susmitha Suruthi.N.">
+<meta property="og:image" content="https://vazhikatti-casestudy.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A1216;--ink:#0A1216;--mint:#73D9C7;--teal:#0F6665;--body:#D1DEE0;--line:rgba(255,255,255,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--body);font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:20;height:64px;display:flex;align-items:center;gap:16px;padding:0 24px;background:rgba(10,18,22,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#fff;font-size:16px;white-space:nowrap}
+.brand img{width:32px;height:32px;border-radius:8px}
+.brand small{color:var(--mint);font-weight:500;font-size:14px}
+.spacer{flex:1}
+details{position:relative}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;color:#fff}
+summary::-webkit-details-marker{display:none}
+summary:hover{border-color:rgba(115,217,199,.4)}
+details ul{position:absolute;right:0;top:48px;width:280px;max-height:70vh;overflow:auto;list-style:none;padding:8px;background:#101C21;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 48px rgba(0,0,0,.45)}
+details li a{display:flex;gap:12px;padding:10px 12px;border-radius:10px;font-size:14px}
+details li a span{color:var(--mint);font-variant-numeric:tabular-nums;width:20px}
+details li a:hover{background:rgba(115,217,199,.08);color:#fff}
+.cta{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:999px;background:var(--mint);color:var(--ink);font-weight:600;font-size:14px;white-space:nowrap;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}
+.cta svg{width:18px;height:18px}
+main{max-width:1440px;margin:0 auto}
+section{position:relative}
+section img{display:block;width:100%;height:auto}
+.hot{position:absolute;border-radius:16px;outline-offset:2px}
+.hot:hover{background:rgba(115,217,199,.08)}
+.hot:focus-visible{outline:2px solid var(--mint)}
+footer{border-top:1px solid var(--line);padding:56px 24px 40px}
+.foot{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between}
+.foot h2{color:#fff;font-size:28px;font-weight:600;margin-bottom:6px}
+.foot p{font-size:15px;opacity:.8}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);font-size:15px;font-weight:500;color:#fff}
+.links a:hover{border-color:var(--mint);color:var(--mint)}
+.links svg{width:20px;height:20px}
+.copy{max-width:1200px;margin:40px auto 0;font-size:13px;opacity:.55}
+@media (max-width:640px){header{padding:0 14px;gap:10px}.brand small,.cta .lbl-long{display:none}summary .lbl{display:none}summary{padding:0 12px}.foot h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#cover"><img src="favicon.png" alt="" width="32" height="32">Vazhikatti <small>· UX Case Study</small></a>
+  <div class="spacer"></div>
+  <details><summary aria-label="Chapters"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="lbl">Chapters</span></summary><ul><li><a href="#cover"><span>01</span>Cover</a></li><li><a href="#about"><span>02</span>About</a></li><li><a href="#problem"><span>03</span>Problem & Solution</a></li><li><a href="#audience"><span>04</span>Target Audience</a></li><li><a href="#considerations"><span>05</span>Design Considerations</a></li><li><a href="#process"><span>06</span>Design Thinking</a></li><li><a href="#market"><span>07</span>Market Research</a></li><li><a href="#synthesis"><span>08</span>Research Synthesis</a></li><li><a href="#persona"><span>09</span>Persona & Journey</a></li><li><a href="#flow"><span>10</span>User Flow</a></li><li><a href="#ia"><span>11</span>Information Architecture</a></li><li><a href="#system"><span>12</span>Design System</a></li><li><a href="#decisions"><span>13</span>Design Decisions</a></li><li><a href="#components"><span>14</span>Components</a></li><li><a href="#brand"><span>15</span>Brand</a></li><li><a href="#ui"><span>16</span>UI Design</a></li><li><a href="#prototype"><span>17</span>Prototype</a></li><li><a href="#learnings"><span>18</span>Learning Outcomes</a></li><li><a href="#thanks"><span>19</span>Thank You</a></li></ul></details>
+  <a class="cta" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1171-4086&starting-point-node-id=1171%3A4086&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener">Try <span class="lbl-long">the prototype</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+</header>
+<main>
+<section id="cover" aria-label="Cover"><img src="images/01.webp" width="1440" height="847" alt="Vazhikatti, a UX case study for one app that plans, tickets and tracks bus, metro and train journeys in Chennai" loading="eager" fetchpriority="high" decoding="async"></section>
+<section id="about" aria-label="About"><img src="images/02.webp" width="1440" height="1215" alt="About the project" loading="lazy" decoding="async"></section>
+<section id="problem" aria-label="Problem & Solution"><img src="images/03.webp" width="1440" height="1840" alt="Problem statement and proposed solution" loading="lazy" decoding="async"></section>
+<section id="audience" aria-label="Target Audience"><img src="images/04.webp" width="1440" height="1018" alt="Target audience" loading="lazy" decoding="async"></section>
+<section id="considerations" aria-label="Design Considerations"><img src="images/05.webp" width="1440" height="2671" alt="Design considerations and key features" loading="lazy" decoding="async"></section>
+<section id="process" aria-label="Design Thinking"><img src="images/06.webp" width="1440" height="1064" alt="Design thinking process" loading="lazy" decoding="async"></section>
+<section id="market" aria-label="Market Research"><img src="images/07.webp" width="1440" height="1756" alt="Market and competitor research" loading="lazy" decoding="async"></section>
+<section id="synthesis" aria-label="Research Synthesis"><img src="images/08.webp" width="1440" height="1769" alt="Research synthesis and insights" loading="lazy" decoding="async"></section>
+<section id="persona" aria-label="Persona & Journey"><img src="images/09-1.webp" width="1440" height="1624" alt="User persona, empathy map and journey map" loading="lazy" decoding="async"><img src="images/09-2.webp" width="1440" height="1623" alt="" loading="lazy" decoding="async"></section>
+<section id="flow" aria-label="User Flow"><img src="images/10.webp" width="1440" height="2003" alt="User flow" loading="lazy" decoding="async"></section>
+<section id="ia" aria-label="Information Architecture"><img src="images/11.webp" width="1440" height="1421" alt="Information architecture" loading="lazy" decoding="async"></section>
+<section id="system" aria-label="Design System"><img src="images/12.webp" width="1440" height="1236" alt="Design system: colours, type and spacing" loading="lazy" decoding="async"></section>
+<section id="decisions" aria-label="Design Decisions"><img src="images/13-1.webp" width="1440" height="2153" alt="Design decisions" loading="lazy" decoding="async"><img src="images/13-2.webp" width="1440" height="2153" alt="" loading="lazy" decoding="async"></section>
+<section id="components" aria-label="Components"><img src="images/14.webp" width="1440" height="860" alt="Components: icons, inputs, cards and navigation" loading="lazy" decoding="async"></section>
+<section id="brand" aria-label="Brand"><img src="images/15.webp" width="1440" height="1293" alt="Brand logo and app icon" loading="lazy" decoding="async"></section>
+<section id="ui" aria-label="UI Design"><img src="images/16-1.webp" width="1440" height="2339" alt="High-fidelity UI design across nine key moments" loading="lazy" decoding="async"><img src="images/16-2.webp" width="1440" height="2339" alt="" loading="lazy" decoding="async"><img src="images/16-3.webp" width="1440" height="2339" alt="" loading="lazy" decoding="async"><img src="images/16-4.webp" width="1440" height="2337" alt="" loading="lazy" decoding="async"></section>
+<section id="prototype" aria-label="Prototype"><img src="images/17.webp" width="1440" height="1431" alt="Interactive prototype" loading="lazy" decoding="async"><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1171-4086&starting-point-node-id=1171%3A4086&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the prototype" style="left:64.583%;top:39.133%;width:18.889%;height:4.472%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1171-4086&starting-point-node-id=1171%3A4086&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Onboarding flow" style="left:66.319%;top:46.122%;width:25.833%;height:5.590%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1131-1889&starting-point-node-id=1131%3A1889&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Home flow" style="left:66.319%;top:51.712%;width:25.833%;height:5.451%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1131-2042&starting-point-node-id=1131%3A2042&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Home with a planned trip flow" style="left:66.319%;top:57.163%;width:25.833%;height:5.521%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1154-2063&starting-point-node-id=1154%3A2063&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Plan a journey flow" style="left:66.319%;top:62.683%;width:25.833%;height:5.521%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1164-2557&starting-point-node-id=1164%3A2557&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Buy a ticket flow" style="left:66.319%;top:68.204%;width:25.833%;height:5.521%"></a><a class="hot" href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1169-3676&starting-point-node-id=1169%3A3676&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener" aria-label="Open the Track a journey flow" style="left:66.319%;top:73.725%;width:25.833%;height:5.940%"></a></section>
+<section id="learnings" aria-label="Learning Outcomes"><img src="images/18.webp" width="1440" height="947" alt="Learning outcomes and conclusion" loading="lazy" decoding="async"></section>
+<section id="thanks" aria-label="Thank You"><img src="images/19.webp" width="1440" height="1180" alt="Thank you" loading="lazy" decoding="async"></section>
+</main>
+<footer>
+  <div class="foot">
+    <div><h2>Susmitha Suruthi.N</h2><p>UI/UX Designer · Designed Vazhikatti end to end, from research to prototype.</p></div>
+    <div class="links">
+      <a href="mailto:ssuruthin@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ssuruthin@gmail.com</a>
+      <a href="https://www.linkedin.com/in/susmitha-suruthi-n-9a2236412" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
+      <a href="https://www.figma.com/proto/FJTolKk5x1wG5ptlME1E2s/?page-id=232%3A366&node-id=1171-4086&starting-point-node-id=1171%3A4086&scaling=scale-down&content-scaling=fixed&show-proto-sidebar=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Prototype</a>
+    </div>
+  </div>
+  <p class="copy">© 2026 Susmitha Suruthi.N. Vazhikatti is a personal UX case study.</p>
+</footer>
+<script>document.querySelectorAll('details li a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));</script>
+</body>
+</html>
